@@ -65,7 +65,7 @@
 ## 🚀 Featured Projects
 
 ### 🔧 [Platformctl – DevOps Automation CLI Tool](https://github.com/prabha332/platformctl)
-> **Oct 2025 – Mar 2026**
+> **Jan 2026 – Present**
 
 A custom Python CLI tool to automate Kubernetes operations and infrastructure workflows.
 
